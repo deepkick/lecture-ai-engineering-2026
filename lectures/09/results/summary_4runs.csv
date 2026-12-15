@@ -1,0 +1,5 @@
+label,n_questions,input_tokens_median,input_tokens_total,output_tokens_median,output_tokens_total,elapsed_s_median,elapsed_s_total,n_no_declaration,n_zero_citations,model,prompt_sha
+before,22,7003.5,154683,390,11109,11.9,451.8,2,5,gemini-3.1-flash-lite,e8bc154203bc
+before2,22,6954.5,150754,324,9273,9.1,550.0,3,5,gemini-3.1-flash-lite,e8bc154203bc
+after,22,5516.5,122665,298.5,9434,11.7,758.4,6,9,gemini-3.1-flash-lite,e8bc154203bc
+after2,22,5455.5,127619,325.5,8938,12.7,469.6,4,7,gemini-3.1-flash-lite,e8bc154203bc

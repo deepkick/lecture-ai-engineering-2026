@@ -1,0 +1,2 @@
+label,qid,attempt,sent_at,thread_id,status,error_text,client_elapsed_s
+smoke,q05,1,2026-12-16T00:23:13+09:00,a08dcbe2-75b3-45bb-a342-eea6d0dd6674,ok,,5.0

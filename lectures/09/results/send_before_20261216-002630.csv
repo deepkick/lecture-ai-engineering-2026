@@ -1,0 +1,29 @@
+label,qid,attempt,sent_at,thread_id,status,error_text,client_elapsed_s
+before,q01,1,2026-12-16T00:26:30+09:00,447d36e9-517b-42f6-9683-aef4d818d714,ok,,20.7
+before,q02,1,2026-12-16T00:27:00+09:00,525851d6-5a84-442c-b2ae-14e9c90a9ae3,ok,,12.0
+before,q03,1,2026-12-16T00:27:30+09:00,f2d85959-03e6-4cfa-aacf-57b30b6ba564,ok,,6.3
+before,q04,1,2026-12-16T00:28:00+09:00,826227d3-a921-41a8-a628-a0776b84c955,error,generation_failed: Failed to generate response from the language model.,2.9
+before,q04,2,2026-12-16T00:29:03+09:00,623af004-024a-4581-a303-e67d76ba4fb4,ok,,5.7
+before,q05,1,2026-12-16T00:29:33+09:00,73598a31-65c7-4c68-861a-79f33a319583,ok,,8.1
+before,q06,1,2026-12-16T00:30:03+09:00,ac6c2e46-51f4-455e-bc67-e99e0056ee26,error,generation_failed: Failed to generate response from the language model.,4.1
+before,q06,2,2026-12-16T00:31:07+09:00,7a776f31-9816-43bd-8961-d1c6865dbcde,ok,,5.1
+before,q07,1,2026-12-16T00:31:37+09:00,971fc716-f2c7-4dc3-a238-d1e2d0cd76d7,ok,,3.8
+before,q08,1,2026-12-16T00:32:07+09:00,a0ffc446-b7f4-4569-9289-2d7d9e094223,error,generation_failed: Failed to generate response from the language model.,5.2
+before,q08,2,2026-12-16T00:33:12+09:00,52c98c2a-47ae-44cc-a269-2c151927827d,ok,,11.7
+before,q09,1,2026-12-16T00:33:42+09:00,dbaafc61-9876-4eca-a79e-80fbd763a1de,ok,,177.9
+before,q10,1,2026-12-16T00:36:40+09:00,fdf57760-dda8-4ee3-a9ec-3ee1fd526aee,error,generation_failed: Failed to generate response from the language model.,42.5
+before,q10,2,2026-12-16T00:38:23+09:00,0d3bcfe5-600f-418a-a1c6-f3aa160b1bf3,ok,,11.8
+before,q11,1,2026-12-16T00:38:53+09:00,f999b537-c1d5-43ae-b095-ee583dbed037,ok,,9.8
+before,q12,1,2026-12-16T00:39:23+09:00,3dc8f97f-c3c2-48cf-854e-8fa432072fa4,ok,,12.6
+before,q13,1,2026-12-16T00:39:53+09:00,830a97df-9b73-42e3-a8ab-769bc5d735bf,error,generation_failed: Failed to generate response from the language model.,4.3
+before,q13,2,2026-12-16T00:40:57+09:00,68b9a0a6-8457-43b3-b933-795a34cf3396,ok,,9.7
+before,q14,1,2026-12-16T00:41:27+09:00,7cd2f73b-fa81-4687-a9ac-9042c53a8e57,ok,,8.1
+before,q15,1,2026-12-16T00:41:57+09:00,d9cc8f13-15b2-43a2-99cc-5fb751f4239a,ok,,16.6
+before,q16,1,2026-12-16T00:42:27+09:00,85436603-e281-479d-aeb1-43eaa2d5701c,ok,,19.9
+before,q17,1,2026-12-16T00:42:57+09:00,f17c6ec2-bc0a-4958-b695-552e01e3b012,error,generation_failed: Failed to generate response from the language model.,8.6
+before,q17,2,2026-12-16T00:44:06+09:00,643b3f93-f83a-4149-85c9-e3d7f23da8d0,ok,,32.4
+before,q18,1,2026-12-16T00:44:38+09:00,7b624ae1-d79e-424a-a538-04008940f62a,ok,,15.4
+before,q19,1,2026-12-16T00:45:08+09:00,6509bdf5-997d-414e-8e9f-23ab5f587b3e,ok,,12.0
+before,q20,1,2026-12-16T00:45:38+09:00,47a3f7cc-5eb3-4140-88f9-d72313f100c6,ok,,18.9
+before,q21,1,2026-12-16T00:46:08+09:00,0436662a-a245-4a25-88cd-866d8eca56ca,ok,,23.0
+before,q22,1,2026-12-16T00:46:38+09:00,0a81c5dc-1fd3-4ebe-96fe-7eeaa222a833,ok,,10.6

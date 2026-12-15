@@ -1,0 +1,2 @@
+label,qid,model,prompt_sha,elapsed_s,input_tokens,output_tokens,n_searches,search_kinds,n_results,n_results_visible,n_unique_blocks,answer_type,n_declared,n_accepted,n_rejected,n_citations,displayed_chars,trace_answer_chars
+smoke_before2,q12,gemini-3.1-flash-lite,e8bc154203bc,7.6,7016,306,1,vector:1;keyword:0,5,5,5,grounded,3,3,0,3,295,295

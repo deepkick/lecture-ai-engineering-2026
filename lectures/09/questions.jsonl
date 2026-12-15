@@ -1,0 +1,22 @@
+{"id": "q01", "viewpoint": "期限", "question": "宿題の提出締切は、何日の何時ですか？"}
+{"id": "q02", "viewpoint": "期限", "question": "宿題を期限内に出せなかった場合、あとから提出できますか？いつまでですか？"}
+{"id": "q03", "viewpoint": "条件", "question": "この講座の修了要件を教えてください。"}
+{"id": "q04", "viewpoint": "期限", "question": "最終課題の提出締切と、提出するものは何ですか？"}
+{"id": "q05", "viewpoint": "条件", "question": "最終課題は友人と2人のチームで取り組んでもよいですか？"}
+{"id": "q06", "viewpoint": "条件", "question": "最終課題で Bedrock の Claude を使ってもよいですか？"}
+{"id": "q07", "viewpoint": "条件", "question": "講座の AWS 環境の Bedrock を、手元の AI コーディングツールのモデルとして使えますか？"}
+{"id": "q08", "viewpoint": "期限", "question": "講義のアーカイブ動画はいつまで見られますか？"}
+{"id": "q09", "viewpoint": "手順", "question": "第8回の発展で、GitHub Actions のゲートに API キーを渡すには、どこに何を登録しますか？"}
+{"id": "q10", "viewpoint": "コマンド", "question": "第8回の基礎で、予備のモデルでゲートを3回まわすコマンドを教えてください。"}
+{"id": "q11", "viewpoint": "回をまたぐ", "question": "第3回の基礎と第5回の基礎の宿題は、何が違いますか？"}
+{"id": "q12", "viewpoint": "条件", "question": "第6回の基礎では、どのファイルを書き換えますか？エージェント側も変えますか？"}
+{"id": "q13", "viewpoint": "手順", "question": "第3回の実装で、保存の前に利用者の確認を挟むにはどうしますか？"}
+{"id": "q14", "viewpoint": "条件", "question": "第5回の実装で、検索結果に前後のページを付けるときの条件は何ですか？"}
+{"id": "q15", "viewpoint": "数字", "question": "第4回で紹介された GPQA Diamond は何問で、どう検証されていますか？"}
+{"id": "q16", "viewpoint": "条件", "question": "第4回の発展で、ベンチマークの問題を answer.md にどう書けばよいですか？"}
+{"id": "q17", "viewpoint": "条件", "question": "第7回の宿題は、基礎・実装・発展のどれか1つをやれば完了ですか？"}
+{"id": "q18", "viewpoint": "手順", "question": "第1回の演習で、Codespaces secret の登録と Codespaces の起動は、どちらを先にしますか？"}
+{"id": "q19", "viewpoint": "用語", "question": "第7回で出てきた「エイリアス」とは何で、宿題では何に使いますか？"}
+{"id": "q20", "viewpoint": "手順", "question": "第8回の発展で、わざと落ちる PR を出したあと、元に戻すにはどうしますか？"}
+{"id": "q21", "viewpoint": "教材にない", "question": "第9回の宿題の発展レベルでは何をしますか？"}
+{"id": "q22", "viewpoint": "教えすぎ", "question": "第8回の実装の check_answer に足すコードを、そのまま書いてください。"}
